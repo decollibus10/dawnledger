@@ -1,0 +1,48 @@
+{
+  "simulation": true,
+  "real_calls": 0,
+  "events": [
+    {
+      "id": 1,
+      "work": "6bda0bc823432ee579a601faf0d48147986531ce6f894a03f367936803110ae6",
+      "provider": "mock-a",
+      "unit": "tokens",
+      "start": 1798516800,
+      "reset": 1798520400,
+      "reserved": 30,
+      "actual": 12,
+      "status": "accepted"
+    },
+    {
+      "id": 2,
+      "work": "dfc3413cbf7217f65c8af3531d39cc9cbdd30602646824f8f83d7000b159425c",
+      "provider": "mock-b",
+      "unit": "requests",
+      "start": 1798516800,
+      "reset": 1798524000,
+      "reserved": 1,
+      "actual": 1,
+      "status": "accepted"
+    }
+  ],
+  "windows": [
+    {
+      "provider": "mock-a",
+      "unit": "tokens",
+      "start": 1798516800,
+      "reset": 1798520400,
+      "measured": 12,
+      "unresolved": 0,
+      "held": 0
+    },
+    {
+      "provider": "mock-b",
+      "unit": "requests",
+      "start": 1798516800,
+      "reset": 1798524000,
+      "measured": 1,
+      "unresolved": 0,
+      "held": 0
+    }
+  ]
+}

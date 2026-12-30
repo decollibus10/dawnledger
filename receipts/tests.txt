@@ -1,0 +1,47 @@
+test_adapter_minimal (test_allowance.Accounting.test_adapter_minimal) ... ok
+test_inconsistent_retry (test_allowance.Accounting.test_inconsistent_retry) ... ok
+test_invalid_usage (test_allowance.Accounting.test_invalid_usage) ... ok
+test_repeat_once (test_allowance.Accounting.test_repeat_once) ... ok
+test_unit_isolation (test_allowance.Accounting.test_unit_isolation) ... ok
+test_unsettled_usage (test_allowance.Accounting.test_unsettled_usage) ... ok
+test_windows_separate (test_allowance.Accounting.test_windows_separate) ... ok
+test_discovery_only (test_allowance.Beacon.test_discovery_only) ... ok
+test_dual_review (test_allowance.Beacon.test_dual_review) ... ok
+test_explicit_choice (test_allowance.Beacon.test_explicit_choice) ... ok
+test_language_fallback_preserves_links (test_allowance.Beacon.test_language_fallback_preserves_links) ... ok
+test_close_boundary (test_allowance.Timing.test_close_boundary) ... ok
+test_dst_autumn (test_allowance.Timing.test_dst_autumn) ... ok
+test_dst_spring (test_allowance.Timing.test_dst_spring) ... ok
+test_exact_fit (test_allowance.Timing.test_exact_fit) ... ok
+test_fraction_rounds_up (test_allowance.Timing.test_fraction_rounds_up) ... ok
+test_insufficient_runtime (test_allowance.Timing.test_insufficient_runtime) ... ok
+test_invalid_balance (test_allowance.Timing.test_invalid_balance) ... ok
+test_less_than_floor (test_allowance.Timing.test_less_than_floor) ... ok
+test_short_future_slot (test_allowance.Timing.test_short_future_slot) ... ok
+test_small_request_pool (test_allowance.Timing.test_small_request_pool) ... ok
+test_two_usable_slots (test_allowance.Timing.test_two_usable_slots) ... ok
+test_unknown_balance (test_allowance.Timing.test_unknown_balance) ... ok
+test_favorite (test_dawn.Discovery.test_favorite) ... ok
+test_locales (test_dawn.Discovery.test_locales) ... ok
+test_opt_in (test_dawn.Discovery.test_opt_in) ... ok
+test_opt_out (test_dawn.Discovery.test_opt_out) ... ok
+test_unavailable_closed_duplicate_scope_stale (test_dawn.Discovery.test_unavailable_closed_duplicate_scope_stale) ... ok
+test_approval (test_dawn.Scheduler.test_approval) ... ok
+test_conflict (test_dawn.Scheduler.test_conflict) ... ok
+test_daytime (test_dawn.Scheduler.test_daytime) ... ok
+test_duplicate_docs (test_dawn.Scheduler.test_duplicate_docs) ... ok
+test_floor_and_reset (test_dawn.Scheduler.test_floor_and_reset) ... ok
+test_independent_acceptance (test_dawn.Scheduler.test_independent_acceptance) ... ok
+test_interrupt_restart (test_dawn.Scheduler.test_interrupt_restart) ... ok
+test_maintainer (test_dawn.Scheduler.test_maintainer) ... ok
+test_overrun (test_dawn.Scheduler.test_overrun) ... ok
+test_retry_limit (test_dawn.Scheduler.test_retry_limit) ... ok
+test_safe_stop (test_dawn.Scheduler.test_safe_stop) ... ok
+test_stale (test_dawn.Scheduler.test_stale) ... ok
+test_unknown_cost (test_dawn.Scheduler.test_unknown_cost) ... ok
+test_unknown_quota (test_dawn.Scheduler.test_unknown_quota) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.020s
+
+OK

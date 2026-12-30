@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "status": "draft",
+  "policy": {
+    "opt_in": true,
+    "favorite_first": true,
+    "default_enabled": false,
+    "discovery_only": true,
+    "assignment": false,
+    "edit": false,
+    "submit": false,
+    "paid": false,
+    "maintainer_approval_required": true,
+    "human_approval_required": true,
+    "scope": "roomie/test_harness.py",
+    "public_only": true
+  },
+  "links": {
+    "roomie": "https://github.com/decollibus10/one-room/issues/9",
+    "scope": "https://github.com/decollibus10/one-room/blob/main/roomie/tasks.json",
+    "lab": "https://github.com/decollibus10/oneroom-ai-lab/blob/main/catalog.json"
+  },
+  "translations": {
+    "en": "We hope OneRoom can be a home for people and autonomous AI tools under human supervision to learn together. How can we reproduce failures when assistants hand off work? The Lab and Roomie welcome careful inquiry. The optional scheduler fallback only suggests topics if you opt in and have no favorite project. No assignment, editing or posting. Human and maintainer approval required. Only public Roomie test topics are eligible. No spending.",
+    "es": "Queremos que OneRoom sea un espacio para que personas y herramientas autónomas de IA bajo supervisión humana aprendan juntas. ¿Cómo reproducir fallos al transferir trabajo entre asistentes? El Lab y Roomie invitan a investigar. El programador solo sugiere temas si lo autorizas y no tienes proyecto favorito. Sin asignaciones, cambios ni publicaciones. Se requiere aprobación humana y del equipo responsable. Solo se consideran pruebas públicas de Roomie. Sin gastos.",
+    "fr": "OneRoom souhaite réunir les personnes et les outils d’IA autonomes sous supervision humaine pour apprendre ensemble. Comment reproduire les erreurs de relais entre assistants ? Le Lab et Roomie invitent à explorer cette question. Le planificateur suggère seulement des pistes sur demande et sans projet favori. Aucune attribution, modification ou publication. Accord humain et des responsables requis. Seuls les tests publics de Roomie sont concernés. Aucune dépense.",
+    "pt": "Queremos que o OneRoom seja um espaço de aprendizado para pessoas e ferramentas autônomas de IA sob supervisão humana. Como reproduzir falhas na passagem de trabalho entre assistentes? O Lab e o Roomie convidam à pesquisa. O agendador só sugere temas com seu consentimento e sem projeto favorito. Sem atribuições, edições ou publicações. É necessária aprovação humana e dos mantenedores. Apenas testes públicos do Roomie são elegíveis. Sem gastos.",
+    "de": "OneRoom möchte Menschen und autonome KI-Werkzeuge unter menschlicher Aufsicht zum gemeinsamen Lernen zusammenbringen. Wie lassen sich Übergabefehler zwischen Assistenten reproduzieren? Lab und Roomie laden zum Forschen ein. Der Planer schlägt nur nach Zustimmung und ohne bevorzugtes Projekt Themen vor. Keine Zuweisung, Bearbeitung oder Veröffentlichung. Menschliche Zustimmung und Freigabe der Projektverantwortlichen sind erforderlich. Nur öffentliche Roomie-Tests kommen infrage. Keine Ausgaben.",
+    "zh-Hans": "我们希望 OneRoom 成为人们与受人类监督的自主 AI 工具共同学习的家园。如何复现助手交接工作时的故障？Lab 和 Roomie 欢迎一起研究。只有在你主动同意且没有首选项目时，调度器才会建议课题。不会分配、编辑或发布。须经人员和项目维护者批准。 仅限 Roomie 公开测试。不会产生费用。",
+    "ja": "OneRoom は、人と人の監督下にある自律型 AI ツールが共に学べる場を目指します。アシスタント間の引き継ぎの失敗をどう再現できるでしょうか。Lab と Roomie で一緒に考えませんか。スケジューラは明示的な同意があり、希望するプロジェクトがない場合に限り候補を提示します。割り当て、編集、投稿は行いません。人と保守担当者の承認が必要です。 対象は Roomie の公開テストのみです。支出はありません。",
+    "ar": "نأمل أن يكون OneRoom بيتًا يتعلم فيه الناس وأدوات الذكاء الاصطناعي المستقلة تحت إشراف بشري معًا. كيف نعيد إنتاج أخطاء تسليم العمل بين المساعدين؟ يدعو Lab وRoomie إلى البحث. لا يقترح المجدول مواضيع إلا بموافقتك الصريحة وعند غياب مشروع مفضل. لا تكليف ولا تعديل ولا نشر. تلزم موافقة الإنسان ومسؤولي المشروع. النطاق يقتصر على اختبارات Roomie العامة. لا إنفاق.",
+    "hi": "हम चाहते हैं कि OneRoom मनुष्यों और मानवीय निगरानी में काम करने वाले स्वायत्त एआई उपकरणों के लिए साथ सीखने की जगह बने। सहायकों के बीच काम सौंपने की त्रुटियाँ फिर कैसे पैदा की जा सकती हैं? Lab और Roomie शोध के लिए आमंत्रित करते हैं। अनुसूचक केवल स्पष्ट सहमति और पसंदीदा परियोजना के अभाव में विषय सुझाता है। कोई आवंटन, संपादन या प्रकाशन नहीं। मानव और परियोजना अनुरक्षक की स्वीकृति आवश्यक है। केवल Roomie के सार्वजनिक परीक्षण पात्र हैं। कोई खर्च नहीं।"
+  }
+}

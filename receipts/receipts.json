@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "work": "6bda0bc823432ee579a601faf0d48147986531ce6f894a03f367936803110ae6",
+    "approval": "30055be76a3b8fb99f023017e4700c9d8ed051b4ffcd4ac66606e5c974594307",
+    "provider": "mock-a",
+    "unit": "tokens",
+    "start": 1798516800,
+    "reset": 1798520400,
+    "reserved": 30,
+    "actual": 12,
+    "status": "accepted",
+    "result": {
+      "disclosure": "AI-assisted draft. Human review required.",
+      "license": "CC0-1.0",
+      "output": "Mean latency (ms) from observations.csv lines 2\u20135: A=12.0, B=9.0. Small synthetic sample.",
+      "sha256": "3f88bdc1b522da720c468259269a1033906e9696985093a04c60df242754215d",
+      "source": "observations.csv"
+    },
+    "snapshot": {
+      "included": true,
+      "individual": true,
+      "observed": 1798516900,
+      "paid": false,
+      "provider": "mock-a",
+      "remaining": 100,
+      "reset": 1798520400,
+      "start": 1798516800,
+      "unit": "tokens"
+    },
+    "job": {
+      "deadline": 1798545700,
+      "kind": "research",
+      "maximum": 30,
+      "provider": "mock-a",
+      "rules": {
+        "ai_allowed": true,
+        "authorized": true,
+        "disclose": true,
+        "license": "CC0-1.0",
+        "maintainer_permitted": true,
+        "synthetic": true
+      },
+      "source": "caab5544b36950e084c36f4c77f0c51bc5294c88ced0bde3a6221d96f57172d8"
+    },
+    "dispatched": 1798516900
+  },
+  {
+    "id": 2,
+    "work": "dfc3413cbf7217f65c8af3531d39cc9cbdd30602646824f8f83d7000b159425c",
+    "approval": "49fcfc41ce8317bba953b553d4ea4e5666f4a6f7f6dd80d190c15529c78ed17e",
+    "provider": "mock-b",
+    "unit": "requests",
+    "start": 1798516800,
+    "reset": 1798524000,
+    "reserved": 1,
+    "actual": 1,
+    "status": "accepted",
+    "result": {
+      "disclosure": "AI-assisted draft. Human review required.",
+      "license": "CC0-1.0",
+      "output": "AI-assisted draft. Human review required.\n--- a/example.md\n+++ b/example.md\n@@ -1,3 +1,3 @@\n # Timer\n \n-The ms column records seconds.\n+The ms column records milliseconds.\n",
+      "sha256": "4bbcc62a9d90fbe14aee6ffef6bf671ea47848a6eb11146b9a9e1f51504a1644",
+      "source": "example.md"
+    },
+    "snapshot": {
+      "included": true,
+      "individual": true,
+      "observed": 1798516900,
+      "paid": false,
+      "provider": "mock-b",
+      "remaining": 5,
+      "reset": 1798524000,
+      "start": 1798516800,
+      "unit": "requests"
+    },
+    "job": {
+      "deadline": 1798545700,
+      "kind": "docs",
+      "maximum": 1,
+      "provider": "mock-b",
+      "rules": {
+        "ai_allowed": true,
+        "authorized": true,
+        "disclose": true,
+        "license": "CC0-1.0",
+        "maintainer_permitted": true,
+        "synthetic": true
+      },
+      "source": "bff06aff67e7a33ce68da0eaad27e4b3725e491b05b3caa8e5aa74940ead2891"
+    },
+    "dispatched": 1798516900
+  }
+]

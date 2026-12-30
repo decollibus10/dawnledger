@@ -1,0 +1,1 @@
+PASS • both golden outputs, source pins, approvals, windows, floors and usage
