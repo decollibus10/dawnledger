@@ -1,5 +1,7 @@
 # DawnLedger
 
+Part of the [OneRoom](https://1room.dev/) project portfolio: [1room.dev/portfolio/dawnledger](https://1room.dev/portfolio/dawnledger/).
+
 **Offline repository candidate · individual use · no installation or network.**
 
 Can a useful, approved task finish before an allowance resets, leaving enough for daytime use? This example includes a durable single-user simulation, two reproducible jobs and independent output checks. No running service, provider connection, real quota savings or external contribution is claimed.
